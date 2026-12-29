@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.topguninitiative.glimpsy",
+      "sha256_cert_fingerprints": ["06:31:BE:EA:73:F2:8B:74:9D:10:FB:1F:E3:99:07:DF:22:A5:DF:B8:97:A5:7E:6E:8D:88:19:FD:A1:D2:31:3F"]
+    }
+  }
+]
