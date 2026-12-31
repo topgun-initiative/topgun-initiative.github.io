@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://topgun-initiative.github.io/sitemap.xml
